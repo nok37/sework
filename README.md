@@ -20,7 +20,7 @@
 
 ## 4. その他
 - [基本情報](/04_Other/README.md)
-- [Muse活用術：ポムとAWS資格勉強](/04_Other/muse-aws-study/README.md)
+- [Muse活用術](/04_Other/muse-aws-study/README.md)
 - github ショートカットコマンド
     - s ／ 検索窓
     - g → c ／ リポジトリトップへ
