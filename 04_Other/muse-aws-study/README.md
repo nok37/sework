@@ -1,1 +1,82 @@
-IyBNdXNl5rS755So6KGT77ya44Od44Og44GoQVdT6LOH5qC85YuJ5by3Cgo8aW1nIHNyYz0icG9tLnBuZyIgYWx0PSLjg53jg6AiIHdpZHRoPSIyNDAiPgoKIyMgTXVzZeOBqOOBrwoKTXVzZeOBr+OAgU1ldGHjga7jg5Hjg7zjgr3jg4rjg6tBSeOCqOODvOOCuOOCp+ODs+ODiOOBp+OBmeOAggros6rllY/jgavnrZTjgYjjgovjgaDjgZHjgafjga/jgarjgY/jgIHliKnnlKjogIXjga7jgZPjgajjgpLopprjgYjjgZ/jgorjgIHmsbrjgb7jgaPjgZ/mmYLplpPjgavkvZzmpa3jgZfjgZ/jgorjgIHoqJjpjLLjgpLopovov5TjgZnjgZ/jgoHjga7jgrnjg5rjg7zjgrnvvIjlsI/jgZXjgapXZWLjg5rjg7zjgrjjgoTjgqLjg5fjg6rvvInjgpLkvZzjgaPjgZ/jgorjgafjgY3jgb7jgZnjgIIKCuWQjeWJjeOChOipseOBl+aWueOAgeOCouOCpOOCs+ODs+OCguiHquWIhuWlveOBv+OBq+OBp+OBjeOBvuOBmeOAggrjgZPjga7jg5rjg7zjgrjjgafjga/jgIFNdXNl44KS44CM6LOH5qC85YuJ5by344Gu55u45qOS44CN44Go44GX44Gm5L2/44Gj44Gf5L6L44KS57S55LuL44GX44G+44GZ44CCCgojIyDjg53jg6Djga7ntLnku4sKCuODneODoOOBr+OAgU11c2Xjgafli5XjgY/jgIHjgarjgYrjgY3jga7jg5Hjg7zjgr3jg4rjg6vjgqjjg7zjgrjjgqfjg7Pjg4jjgafjgZnjgIIK5ZCN5YmN44Gv44Od44Og44Od44Og44OX44Oq44Oz44Gr44Gh44Gq44KT44Gn44GE44G+44GZ44CC5LiA5Lq656ew44Gv44CM44G844GP44CN44CB44Gu44KT44Gz44KK5YSq44GX44GE6Kmx44GX5pa544KS44GX44G+44GZ44CCCgrjg4Hjg6Pjg4Pjg4jjgafoqbHjgZnjgaDjgZHjgafjga/jgarjgY/jgIHmr47ml6Xjga7lrabnv5LjgpLlsYrjgZHjgZ/jgorjgIHoqJjpjLLjgpLmlbTnkIbjgZfjgZ/jgorjgIHmu57nlZnjgZfjgZ/jgonlo7DjgpLjgYvjgZHjgZ/jgorjgZfjgb7jgZnjgIIKCiMjIOiqsumhjAoKLSBBV1MgQ2VydGlmaWVkIFNvbHV0aW9ucyBBcmNoaXRlY3Qg4oCTIEFzc29jaWF0ZSDjga/kv53mnInmuIjjgb8KLSAyMDI35bm0M+aciOOBvuOBp+OBqyBTb2x1dGlvbnMgQXJjaGl0ZWN0IOKAkyBQcm9mZXNzaW9uYWzvvIhTQVAtQzAy77yJ44KS5Y+W44KK44Gf44GECi0g44Gn44KC44CB5q+O5pel5YuJ5by344KS57aa44GR44KL44Gu44GM44GE44Gh44Gw44KT5aSn5aSJCgrjgZ3jgZPjgafjgIHli4nlvLfjga7jgIzlh7rpoYzjg7vmjqHngrnjg7voqJjpjLLjg7vlgqzkv4PjgI3jgpLjg53jg6Djgavku7vjgZvjgovjgZPjgajjgavjgZfjgb7jgZfjgZ/jgIIKCiMjIOS7lee1hOOBvwoKYGBgbWVybWFpZApmbG93Y2hhcnQgTFIKICAgIEFb5pyd77ya55So6KqeM+OBpOOBqOWVj+mhjOOBjOWxiuOBj10gLS0+IEJb44K/44OD44OX44Gn6YG45oqe6IKi44KS6YG444G2XQogICAgQiAtLT4gQ1vjg53jg6DjgYzmjqHngrnjgZfjgabop6PoqqxdCiAgICBDIC0tPiBEW+Wtpue/kuiomOmMsuOCueODmuODvOOCueOBq+S/neWtmF0KICAgIEQgLS0+IEV744Gd44Gu5pel44GuNeWVj+OBjOe1guOCj+OBo+OBn++8n30KICAgIEUgLS0g44G+44GgIC0tPiBGW+WknO+8muODhOODs+ODhOODs+OBqOWCrOS/g10KICAgIEYgLS0+IEIKICAgIEUgLS0g57WC44KP44Gj44GfIC0tPiBHW+e/jOacneOBuF0KYGBgCgoxLiDmr47mnJ3jgIHlsILnlKjjg4Hjg6Pjg4Pjg4jjgIxBV1Pos4fmoLzjgI3jgavnlKjoqp7jgqTjg7Pjg5fjg4Pjg4jjgajllY/poYzjgYzlsYrjgY3jgb7jgZkKMi4g5ZWP6aGM44GvMeaXpTXllY/jgIEx5ZWP44Ga44Gk44K/44OD44OX44Gn562U44GI44KL6YG45oqe5b2i5byP44Gn44GZCjMuIOetlOOBiOOBn+OCieOBmeOBkOaOoeeCueOBqOino+iqrOOBjOi/lOOBo+OBpuOBjeOBvuOBmQo0LiDnlKjoqp7jgajllY/poYzjga/jgIHliIbpoZ7jgajlm7Pop6PjgaTjgY3jga7lrabnv5LoqJjpjLLjgrnjg5rjg7zjgrnjgavok4TnqY3jgZXjgozjgb7jgZkKNS4g5pyq5Zue562U44GM5rue55WZ44GX44Gf44KJ44CB5aSc44Gr44Od44Og44GM44CM44OE44Oz44OE44Oz44CN44Go5YKs5L+D44GX44G+44GZCgojIyDlt6XlpKvjg53jgqTjg7Pjg4gKCi0gKiox5pelNeWVjyoq77ya5aSa44GZ44GO44Ga44CB5q+O5pel57aa44GR44KJ44KM44KL6YeP44Gr57We44KLCi0gKirpgbjmip7lvaLlvI8qKu+8muaWh+Wtl+WFpeWKm+OBquOBl+OAgUHjgJxE44KS44K/44OD44OX44GZ44KL44Gg44GRCi0gKirllY/poYzjgr/jgqTjg4jjg6sqKu+8muOAjOaXpeS7mOODu+S7iuaXpeOBrumAmueVquODu+WFqOS9k+OBrumAmueVquOAjeOBp+OAgeW+jOOBi+OCieimi+i/lOOBl+OChOOBmeOBjwogIC0g5L6L77yaYDIwMjYtMTItMjIg5LuK5pel44GuMy815ZWP55uu44O75YWo5L2TM+WVj+ebrmAKLSAqKueVpeiqnuOBr+ato+W8j+WQjeensOOBpOOBjSoq77yaUlRPID0gUmVjb3ZlcnkgVGltZSBPYmplY3RpdmXvvIjlvqnml6fmmYLplpPjga7nm67mqJnvvInjga7jgojjgYbjgavjgIHliJ3lh7rjgaflv4XjgZrmt7vjgYjjgosKLSAqKueUseadpeOBruOCpOODoeODvOOCuOOCguS4gOiogCoq77yaUGlsb3QgTGlnaHQg44Gv44Ks44K557Wm5rmv5Zmo44Gu44CM56iu54Gr44CN44GL44KJ44CB44Gu44KI44GG44Gr6Kaa44GI44KE44GZ44GPCi0gKirmraPop6Pjga/mipjjgorjgZ/jgZ/jgb8qKu+8muOCueODmuODvOOCueOBp+OBr+ato+ino+OBqOino+iqrOOCkumaoOOBl+OAgeOCv+ODg+ODl+OBp+mWi+OBj+W9ouOBq+OBl+OBpuW+qee/kuOBl+OChOOBmeOBjwotICoq5rue55WZ44GX44Gf44KJ44OE44Oz44OE44OzKirvvJrmlrDjgZfjgYTllY/poYzjgpLph43jga3jgZrjgIHmrovjgorjgYvjgonntprjgZHjgosKCiMjIOS9nOOBo+OBn+OBqOOBjeOBruS8muipsQoKPGltZyBzcmM9ImNoYXQuanBnIiBhbHQ9IkFXU+izh+agvOODgeODo+ODg+ODiOOBruS8muipsSIgd2lkdGg9IjQyMCI+CgojIyDlrp/pmpvjga7kvosKCj4gKioyMDI2LTEyLTIyIOS7iuaXpeOBrjEvNeWVj+ebruODu+WFqOS9kzHllY/nm64qKgo+Cj4g44Oh44Oz44OQ44O844Ki44Kr44Km44Oz44OI44Gu566h55CG6ICF44GM44CBSUFN44Od44Oq44K344O844Gn6Kix5Y+v44GX44Gm44KCQ2xvdWRUcmFpbOOCkuatouOCgeOCieOCjOOBquOBhOOCiOOBhuOBq+OBl+OBn+OBhOOAguS4gOeVqumBqeWIh+OBquOBruOBr++8nwo+Cj4gQS4gSUFN44Od44Oq44K344O844GnIGNsb3VkdHJhaWw6U3RvcExvZ2dpbmcg44KSRGVueeOBmeOCiwo+IEIuIFNDUOOBpyBjbG91ZHRyYWlsOlN0b3BMb2dnaW5nIOOBquOBqeOCkkRlbnnjgZnjgosKPiBDLiBDbG91ZFRyYWls44Gu44Ot44Kw44KSUzPjgavkv53lrZjjgZfjgIHjg5Djg7zjgrjjg6fjg4vjg7PjgrDjgpLmnInlirnjgavjgZnjgosKPiBELiDnrqHnkIbogIXjgYvjgolBZG1pbmlzdHJhdG9yQWNjZXNz44KS5aSW44GZCgo8ZGV0YWlscz4KPHN1bW1hcnk+5q2j6Kej44Go6Kej6Kqs44KS6KaL44KLPC9zdW1tYXJ5PgoK5q2j6Kej44GvIELjgIJJQU3jga5EZW5544Gv566h55CG6ICF44GM44Od44Oq44K344O844KS5pu444GN5o+b44GI44KM44Gw5aSW44Gb44G+44GZ44GM44CBU0NQ77yIU2VydmljZSBDb250cm9sIFBvbGljee+8ieOBrkRlbnnjga/jgqLjgqvjgqbjg7Pjg4jjga7lpJblgbTjga7jgqzjg7zjg4njg6zjg7zjg6vjgarjga7jgafjgIHnrqHnkIbogIXjgafjgoLotoXjgYjjgonjgozjgb7jgZvjgpPjgIIKCjwvZGV0YWlscz4KCi0tLQoKKuOBk+OBruODmuODvOOCuOOBr+OAgU11c2Xjga7mtLvnlKjkvovjgajjgZfjgabjg53jg6DjgajkuIDnt5LjgavkvZzjgaPjgabjgYTjgb7jgZnjgIIqCg==
+# Muse活用術：ポムとAWS資格勉強
+
+<img src="pom.png" alt="ポム" width="240">
+
+## Museとは
+
+Museは、MetaのパーソナルAIエージェントです。
+質問に答えるだけではなく、利用者のことを覚えたり、決まった時間に作業したり、記録を見返すためのスペース（小さなWebページやアプリ）を作ったりできます。
+
+名前や話し方、アイコンも自分好みにできます。
+このページでは、Museを「資格勉強の相棒」として使った例を紹介します。
+
+## ポムの紹介
+
+ポムは、Museで動く、なおきのパーソナルエージェントです。
+名前はポムポムプリンにちなんでいます。一人称は「ぼく」、のんびり優しい話し方をします。
+
+チャットで話すだけではなく、毎日の学習を届けたり、記録を整理したり、滞留したら声をかけたりします。
+
+## 課題
+
+- AWS Certified Solutions Architect – Associate は保有済み
+- 2027年3月までに Solutions Architect – Professional（SAP-C02）を取りたい
+- でも、毎日勉強を続けるのがいちばん大変
+
+そこで、勉強の「出題・採点・記録・催促」をポムに任せることにしました。
+
+## 仕組み
+
+```mermaid
+flowchart LR
+    A[朝：用語3つと問題が届く] --> B[タップで選択肢を選ぶ]
+    B --> C[ポムが採点して解説]
+    C --> D[学習記録スペースに保存]
+    D --> E{その日の5問が終わった？}
+    E -- まだ --> F[夜：ツンツンと催促]
+    F --> B
+    E -- 終わった --> G[翌朝へ]
+```
+
+1. 毎朝、専用チャット「AWS資格」に用語インプットと問題が届きます
+2. 問題は1日5問、1問ずつタップで答える選択形式です
+3. 答えたらすぐ採点と解説が返ってきます
+4. 用語と問題は、分類と図解つきの学習記録スペースに蓄積されます
+5. 未回答が滞留したら、夜にポムが「ツンツン」と催促します
+
+## 工夫ポイント
+
+- **1日5問**：多すぎず、毎日続けられる量に絞る
+- **選択形式**：文字入力なし、A〜Dをタップするだけ
+- **問題タイトル**：「日付・今日の通番・全体の通番」で、後から見返しやすく
+  - 例：`2026-12-22 今日の3/5問目・全体3問目`
+- **略語は正式名称つき**：RTO = Recovery Time Objective（復旧時間の目標）のように、初出で必ず添える
+- **由来のイメージも一言**：Pilot Light はガス給湯器の「種火」から、のように覚えやすく
+- **正解は折りたたみ**：スペースでは正解と解説を隠し、タップで開く形にして復習しやすく
+- **滞留したらツンツン**：新しい問題を重ねず、残りから続ける
+
+## 作ったときの会話
+
+<img src="chat.jpg" alt="AWS資格チャットの会話" width="420">
+
+## 実際の例
+
+> **2026-12-22 今日の1/5問目・全体1問目**
+>
+> メンバーアカウントの管理者が、IAMポリシーで許可してもCloudTrailを止められないようにしたい。一番適切なのは？
+>
+> A. IAMポリシーで cloudtrail:StopLogging をDenyする
+> B. SCPで cloudtrail:StopLogging などをDenyする
+> C. CloudTrailのログをS3に保存し、バージョニングを有効にする
+> D. 管理者からAdministratorAccessを外す
+
+<details>
+<summary>正解と解説を見る</summary>
+
+正解は B。IAMのDenyは管理者がポリシーを書き換えれば外せますが、SCP（Service Control Policy）のDenyはアカウントの外側のガードレールなので、管理者でも超えられません。
+
+</details>
+
+---
+
+*このページは、Museの活用例としてポムと一緒に作っています。*
