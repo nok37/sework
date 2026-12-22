@@ -10,7 +10,7 @@ Museは、MetaのパーソナルAIエージェントです。
 
 ## ポムの紹介
 
-<img src="pom.png" alt="ポム" width="240">
+<img src="https://raw.githubusercontent.com/nok37/sework/master/04_Other/muse-aws-study/pom.png" alt="ポム" width="240">
 
 ポムは、Museで動く、なおきのパーソナルエージェントです。
 名前はポムポムプリンにちなんでいます。一人称は「ぼく」、のんびり優しい話し方をします。
@@ -38,7 +38,7 @@ Museは、MetaのパーソナルAIエージェントです。
 
 ## 作ったときの会話
 
-<img src="chat.jpg" alt="AWS資格チャットの会話" width="420">
+<img src="https://raw.githubusercontent.com/nok37/sework/master/04_Other/muse-aws-study/chat.jpg" alt="AWS資格チャットの会話" width="420">
 
 ## 実際の例
 
